@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>THE MARK HARMON OFFICIAL WEBSITE</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+
+<style>
+.floating-buttons {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    z-index: 999;
+}
+
+.float-btn {
+    padding: 14px 22px;
+    border-radius: 40px;
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 15px;
+    transition: 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+}
+
+.telegram-btn {
+    background: #0088cc;
+    color: white;
+}
+
+.telegram-btn:hover {
+    transform: scale(1.1);
+}
+
+.vip-btn {
+    background: linear-gradient(45deg, gold, #c9a227);
+    color: black;
+    animation: glow 2s infinite;
+}
+
+.vip-btn:hover {
+    transform: scale(1.1);
+}
+
+@keyframes glow {
+    0% { box-shadow: 0 0 10px gold; }
+    50% { box-shadow: 0 0 25px gold; }
+    100% { box-shadow: 0 0 10px gold; }
+}
+</style>
+
+</head>
+<body>
+  <header>
+    <div class="logo">THE MARK HARMON OFFICIAL WEBSITE</div>
+    <nav>
+      <a href="#vip">VIP Membership</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+  <section class="hero">
+    <h1>Exclusive VIP Fan Community</h1>
+    <p>Luxury access, priority updates, and special fan recognition.</p>
+    <button onclick="window.location.href='#vip'">Join VIP Now</button>
+  </section>
+  <section id="vip" class="vip-section">
+    <h2>Become a VIP Member</h2>
+    <p>Gain access to the private VIP Telegram group, priority updates, and notifications about Meet & Greet opportunities.</p>
+    <div class="vip-buttons">
+      <button onclick="window.open('https://nowpayments.io/payment-placeholder-entry', '_blank')">Join VIP - $1000 One-Time</button>
+      <button onclick="window.open('https://nowpayments.io/payment-placeholder-monthly', '_blank')">Subscribe VIP - $600 Monthly</button>
+    </div>
+    <form class="vip-form" action="https://formspree.io/f/yourformid" method="POST">
+      <input type="text" name="name" placeholder="Full Name" required>
+      <input type="email" name="_replyto" placeholder="Email Address" required>
+      <input type="text" name="telegram" placeholder="Telegram Username" required>
+      <input type="text" name="crypto" placeholder="Crypto Used (BTC/ETH/USDT)" required>
+      <input type="text" name="transaction" placeholder="Transaction ID / Payment Reference" required>
+      <button type="submit">Submit Registration</button>
+    </form>
+  </section>
+  <footer>
+    &copy; 2026 THE MARK HARMON OFFICIAL WEBSITE | All Rights Reserved | VIP Telegram: <a href="https://t.me/+1vrKXtaA1zRmMDdk" target="_blank">Join Here</a>
+  </footer>
+
+<!-- Floating Buttons Container -->
+<div class="floating-buttons">
+
+    <a href="https://t.me/+1vrKXtaA1zRmMDdk" target="_blank" class="float-btn telegram-btn">
+        💬 Telegram
+    </a>
+
+    <a href="#vip" class="float-btn vip-btn">
+        ⭐ Join VIP
+    </a>
+
+</div>
+
+</body>
+</html>
